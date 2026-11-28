@@ -1,6 +1,7 @@
-from django.urls import path
-from .views import listar_usuarios
+from rest_framework.routers import SimpleRouter
+from .views import UsuarioViewSet
 
-urlpatterns = [
-    path('usuarios/', listar_usuarios),
-]
+router = SimpleRouter()
+router.register('usuarios', UsuarioViewSet)
+
+urlpatterns = router.urls
