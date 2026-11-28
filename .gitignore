@@ -22,3 +22,6 @@ db.sqlite3
 
 # Logs
 *.log
+
+# Dump do banco (tem dados pessoais e senhas)
+dados.json
